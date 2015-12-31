@@ -8,16 +8,16 @@ Geas will tell you if some beam files are compiled native.
 
 === How it works ?
 
-Geas extract all function calls in project's beam files where
+Geas extracts all function calls in project's beam files where
 abstract code is available and compare to its database.
-Geas keep only the modules existing in its database,
+Geas keeps only the modules existing in its database,
 assuming other are modules created by the project.
 Geas search the starting and optionnaly ending Erlang release
 exporting thoses modules and functions/arity.
 Geas gives you then the compatibility with the highest minimal
 Erlang release and the lowest maximal Erlang release,
 called the release window.
-Geas detect native compilation that can reduce your project
+Geas detects native compilation that can reduce your project
 scattering.
 
 Geas does not use source code for at least three reasons :
@@ -36,7 +36,7 @@ In your Makefile including erlang.mk, simply add :
 BUILD_DEPS = geas
 DEP_PLUGINS = geas
 
-=== When using it ?
+=== When use it ?
 
 - Each time you prepare a project release or update a dependancy.
 - When you plan to add a dependancy to your project
