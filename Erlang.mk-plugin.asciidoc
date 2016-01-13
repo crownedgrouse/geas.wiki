@@ -1,5 +1,3 @@
-== Geas plugin for erlan.mk
-
 === How use it ?
 
 Geas project is needed, but only as build tool and usually not in your relx release.
