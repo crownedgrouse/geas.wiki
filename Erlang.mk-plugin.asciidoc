@@ -1,30 +1,4 @@
-== Geas
-
-Geas is a tool that will detect the runnable official Erlang release window for your project.
-
-Geas will tell you what are the offending functions in the beam files that reduce the available window.
-
-Geas will tell you if some beam files are compiled native.
-
-=== How it works ?
-
-Geas extracts all function calls in project's beam files where
-abstract code is available and compare to its database.
-Geas keeps only the modules existing in its database,
-assuming other are modules created by the project.
-Geas search the starting and optionnaly ending Erlang release
-exporting thoses modules and functions/arity.
-Geas gives you then the compatibility with the highest minimal
-Erlang release and the lowest maximal Erlang release,
-called the release window.
-Geas detects native compilation that can reduce your project
-scattering.
-
-Geas does not use source code for at least three reasons :
-
-- Source code is not always available
-- Source code may compile in different targets depending defines
-- Native compilation cannot be detected from source
+== Geas plugin for erlan.mk
 
 === How use it ?
 
@@ -35,13 +9,6 @@ In your Makefile including erlang.mk, simply add :
 [source,bash]
 BUILD_DEPS = geas
 DEP_PLUGINS = geas
-
-=== When use it ?
-
-- Each time you prepare a project release or update a dependancy.
-- When you plan to add a dependancy to your project
-- When writing your README, to inform your project's users on possible release window
-- To limit test of CI tools on only possible release window
 
 === Usage
 
@@ -86,13 +53,13 @@ $ make geas_guilty
 
 [NOTE]
 ===============================
-As far Geas is using beam files, compilation of source files will be done if necessary.
+As far Geas is using beam files, by default, compilation of source files will be done if necessary.
 ===============================
 
 === Limitations
 
 WARNING: Geas ignore beam files where abstract code is not available.
-This may imply to not detect a break in the computed release window.
+This may imply to not detect a break in the computed release window. However since version 2.0.3, `geas` extract abstract code from source file in such case, if available, as fallback.
 
 CAUTION: Geas does not guarantee that your project will run correctly on the whole release window
 
