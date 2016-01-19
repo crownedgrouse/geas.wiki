@@ -57,7 +57,7 @@ As far Geas is using beam files, by default, compilation of source files will be
 === Limitations
 
 WARNING: Geas ignore beam files where abstract code is not available.
-This may imply to not detect a break in the computed release window. However since version 2.0.3, `geas` extract abstract code from source file in such case, if available, as fallback.
+This may imply to not detect a break in the computed release window. However since version 2.0.4, `geas` extract abstract code from source file in such case, if available, as fallback.
 
 CAUTION: Geas does not guarantee that your project will run correctly on the whole release window
 
