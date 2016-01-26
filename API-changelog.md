@@ -1,6 +1,12 @@
+### Release >= 2.0.5 ###
+Function ``w2l/1`` return the official Erlang release list from a usual ``compat`` release window tuple.
+The returned list take into account both environment variables `GEAS_MY_RELS` and `GEAS_EXC_RELS` if set.
+Those variables are respectively a list of local release available and a list of excluded releases. 
+Format is a blank separated list of official Erlang release names.
+
 ### Release >= 2.0.4 ###
 
-Function compat/2 is added. First argument is root directory of a project, second an atom :
+Function ``compat/2`` is added. First argument is root directory of a project, second an atom :
 - `print` : Same as compat/1. Print global compatibility and dependancies details, like plugins does.
 - `global` : Compatibility of code with official releases including dependancies, returned as usual `compat` tuple term ``{MinDbRel, MinRel, MaxRel, MaxDbRel}``.
 - `deps` : List of dependancies compatibility tuples.
