@@ -11,6 +11,9 @@ Function ``compat/2`` is added. First argument is root directory of a project, s
 - `global` : Compatibility of code with official releases including dependancies, returned as usual `compat` tuple term ``{MinDbRel, MinRel, MaxRel, MaxDbRel}``.
 - `deps` : List of dependancies compatibility tuples.
 
+Environment variable `GEAS_USE_SRC` set to "1" tell Geas to use source file instead of beam files.
+If unset or set to "0", Geas use source file if available to extract abstract code as fallback if unavailable in beam file.
+
 ### Release >= 2.0 ###
 
 A new major feature is added to already existing exported functions: ``compat`` entry, which gives you the official Erlang release window where the beam file(s) can run on. For example : using ``application:ensure_all_started/1`` can only be used starting R16B01 or ``maps`` starting 17.0. As well ``pg`` module cannot be used after 17.5. This can help you to :   
