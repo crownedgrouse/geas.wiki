@@ -12,7 +12,7 @@ Function ``compat/2`` is added. First argument is root directory of a project, s
 - `deps` : List of dependancies compatibility tuples.
 
 Environment variable `GEAS_USE_SRC` set to "1" tell Geas to use source file instead of beam files.
-If unset or set to "0", Geas use source file if available to extract abstract code as fallback if unavailable in beam file.
+If unset or set to "0", Geas use source file as fallback, if available, to extract abstract code if unavailable in beam file.
 
 ### Release >= 2.0 ###
 
