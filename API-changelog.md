@@ -1,3 +1,8 @@
+### Release >= 2.0.6 ###
+Now by default, some releases can be discarded from release window when some module/function/arity used.
+For now only R16B03 + syntax_tools is discarded.
+All known issues is to be declared in ``src/geas_disc.hrl``. 
+
 ### Release >= 2.0.5 ###
 Function ``w2l/1`` return the official Erlang release list from a usual ``compat`` release window tuple.
 The returned list take into account both environment variables `GEAS_MY_RELS` and `GEAS_EXC_RELS` if set.
