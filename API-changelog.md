@@ -4,6 +4,17 @@ For now only R16B03 + syntax_tools is discarded.
 All known issues is to be declared in ``src/geas_disc.hrl``. 
 To disable this feature, simply export ``GEAS_DISC_RELS=0`` environment variable.
 
+``GEAS_LOG`` environment variable let you tune ``geas`` logging. If set, allow logging.
+If set empty, all log levels are printed. Set with a blank separated list of loglevels, print only those ones.
+Allowed loglevels are : debug, notice, warning, error.
+
+Some process dictionary entries are now available after compat run : 
+- geas_calls : list of distinct MFA tuples of all calls in code . 
+- geas_logs  : list of all ``geas`` logs, in tuple format ``{LogLevelAtom, ReasonTerm, FileString}``
+- geas_disc  : list of discarded releases, in tuple format ``{FileString, [{{M, F, A}, {DiscardRelList, OTPBugFixAtom}} |...] }``
+- geas_minrels : list of ``{MinRelNameString, {M, F, A}}``. ``MinRelNameString`` = ``undefined`` for non Erlang MFAs.
+- geas_maxrels : list of ``{MaxRelNameString, {M, F, A}}``. ``MaxRelNameString`` = ``undefined`` for non Erlang MFAs.
+
 ### Release >= 2.0.5 ###
 Function ``w2l/1`` return the official Erlang release list from a usual ``compat`` release window tuple.
 The returned list take into account both environment variables `GEAS_MY_RELS` and `GEAS_EXC_RELS` if set.
