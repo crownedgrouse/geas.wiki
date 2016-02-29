@@ -20,20 +20,29 @@ Example on a test project using cowboy :
 [source,bash]
 ----
 
-   R15                   18.1       Geas database
+   R15                   18.2       Geas database
 ---Min--------Arch-------Max----------------------------------------------------
-   R15B01                           cowboy
-                                    cowlib
+   17.0                             cowboy
+   17.0                             cowlib
                                     ranch
                                     test
 --------------------------------------------------------------------------------
-   R15B01                18.1       Global project
+   17.0                  18.2       Global project
+
+/home/eric/git/test/deps/cowboy/deps/cowlib/ebin/cow_ws.beam
+17.0      maps:get/3
+
+/home/eric/git/test/deps/cowboy/ebin/cowboy.beam
+17.0      maps:get/3
+
+/home/eric/git/test/deps/cowboy/ebin/cowboy_tls.beam
+17.0      maps:get/3
 
 /home/eric/git/test/deps/cowboy/ebin/cowboy_websocket.beam
 R15B01    crypto:hash/2
 ----
 
-The global project can run starting R15B01 up to higher reference in geas database, 18.1 in such case.
+The global project can run starting 17.0 up to higher reference in geas database, 18.2 in such case.
 
 First part table is the compatibility analyze of all elements of the project against geas database.
 This can be done alone by :
