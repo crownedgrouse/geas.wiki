@@ -1,3 +1,6 @@
+### Release >= 2.0.8 ###
+Compilation datetime is not anymore in beam file starting 19.0. API functions return `{datetime, undefined}` in such case.
+
 ### Release >= 2.0.6 ###
 Now by default, some releases can be discarded from release window when some module/function/arity used.
 For now only R16B03 + syntax_tools is discarded.
