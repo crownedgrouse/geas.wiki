@@ -1,5 +1,5 @@
 ### Release >= 2.0.12 ###
-BEAM format add new chunk types "AtU8" and "Dbgi". Geas handle this correctly.
+BEAM format starting 20.0 add new chunk types "AtU8" and "Dbgi". Geas handle this correctly.
 
 ### Release >= 2.0.8 ###
 Compilation datetime is not anymore in beam file starting 19.0. API functions return `{datetime, undefined}` in such case.
