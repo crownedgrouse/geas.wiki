@@ -1,8 +1,8 @@
 ### Release >= 2.0.13 ###
 Information displayed depending environment variables are slightly changed.
 A single capital letter is now used as tag.
-* T = Total (All releases in window)
-* L = Local (All releases in window inside local release window)
+* T = Total (All releases inside computed window)
+* L = Local (All local releases given by `GEAS_MY_RELS` inside computed window)
 * D = Discarded (Discarded releases)
 * E = Excluded (Excluded release)
 
