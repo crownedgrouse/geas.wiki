@@ -5,7 +5,9 @@ A single capital letter is now used as tag.
 * L = Local (All releases in window inside local release window)
 * D = Discarded (Discarded releases)
 * E = Excluded (Excluded release)
+
 New tags shown when using `GEAS_TIPS_RELS=1`
+
 * C = Current (Current Erlang major.minor release used, for example 20.2)
 * P = Patches (Patches detected to be installed on current release, for example 20.2.2)
 * R = Recommended (Patches that should be applied, because code is using module impacted by a patch for current version)
