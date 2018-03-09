@@ -1,3 +1,7 @@
+### rebar 3 ###
+
+Please see [geas_rebar3 plugin](https://github.com/crownedgrouse/geas_rebar3) repository.
+
 ### rebar 2.x ###
 
 Simply add those entries in your `rebar.config` .
@@ -22,7 +26,3 @@ Geas plugin is then available by typing
 ```
 $> rebar geas
 ```
-
-### rebar 3 ###
-
-Please see [geas_rebar3 plugin](https://github.com/crownedgrouse/geas_rebar3) repository.
