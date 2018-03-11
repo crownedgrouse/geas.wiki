@@ -25,3 +25,78 @@ Note that if first and second values are the same, it may imply that beam(s) fil
    - driver  (boolean) Project need to compile C code for a driver or a port
 
 See [API changelog](https://github.com/crownedgrouse/geas/wiki/API-changelog) for detailed informations on API evolution.
+
+## Example ##
+```
+1> geas:info(".").
+{ok,[{name,geas},
+     {version,"2.0.0-alpha"},
+     {description,"Guess Erlang Application Scattering"},
+     {type,lib},
+     {datetime,{2015,5,14,10,56,42}},
+     {native,true},
+     {arch,x86},
+     {os,{unix,linux,"3.13.0"}},
+     {word,32},
+     {compile,"5.0.3"},
+     {erlang,{"17.4","17.4.1","18.0-rc1"}},
+     {compat,{"R15","R15","18.1","18.1"}},
+     {author,"Eric Pailleau <geas@crownedgrouse.com>"},
+     {vcs,{git,"52f7ea4b3c29aa16e337cfd632f786a39d7ecada",
+               "https://github.com/crownedgrouse/geas.git"}},
+     {maintainer,"crownedgrouse  <hidden@hidden>"},
+     {changelog,undefined},
+     {releasenotes,undefined},
+     {driver,false}]}
+
+2> geas:what("ebin").
+{ok,[{name,geas},
+     {version,"2.0.0-alpha"},
+     {description,"Guess Erlang Application Scattering"},
+     {type,lib},
+     {datetime,{2015,5,17,20,43,8}},
+     {native,true},
+     {arch,x86},
+     {os,{unix,linux,"3.13.0"}},
+     {word,32},
+     {compile,"5.0.3"},
+     {erlang,{"17.4","17.4.1","18.0-rc1"}},
+     {compat,{"R15","R15","18.1","18.1"}},
+     {author,"Eric Pailleau <geas@crownedgrouse.com>"}]}
+
+3> geas:what("ebin/geas.beam").
+{ok,[{name,geas},
+     {version,18399160843177623545190499738944067018},
+     {type,lib},
+     {datetime,{2015,5,17,20,43,8}},
+     {native,true},
+     {arch,x86},
+     {os,{unix,linux,"3.13.0"}},
+     {word,32},
+     {compile,"5.0.3"},
+     {erlang,{"17.4","17.4.1","18.0-rc1"}},
+     {compat,{"R15","R15","18.1","18.1"}},
+     {author,"Eric Pailleau <geas@crownedgrouse.com>"}]}
+
+4> geas:offending("test.beam").
+{ok,{[{"R16B01",[{application,ensure_all_started,1}]}],[]}}
+
+5> geas:compat(".", global).
+{"R15","R15B03-1","18.2","18.2"}
+
+6> geas:w2l(geas:compat(".", global)).
+["R15B03-1","R16B","R16B01","R16B02","R16B03-1","17.0",
+ "17.1","17.3","17.4","17.5","18.0","18.1","18.2"]
+
+7>geas:highest_version("R15B03","18.2.1").
+"18.2.1"
+
+8> geas:lowest_version("R15B03","18.2.1").
+"R15B03"
+
+9> geas:git_tag("R16B03").
+"OTP_R16B03"
+10> geas:git_tag("19.3").
+"OTP-19.3"
+
+```
