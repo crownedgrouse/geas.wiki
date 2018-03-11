@@ -1,0 +1,38 @@
+### Using source code ###
+
+Since version 2.0.4, in order to be able to know what Erlang release(s) can compile a project, `geas` can use source files.
+
+As well, starting this version, `geas` use source file, if available, as fallback when abstract code cannot be extracted from beam file.
+
+Simply set `GEAS_USE_SRC=1` as environment variable. (Unset or set `GEAS_USE_SRC=0` to come back to default).
+
+### Listing possible releases ###
+
+Starting version 2.0.5, environment variable `GEAS_MY_RELS` allow to specify only local releases available.
+It is a blank separated list of official Erlang release names.
+
+If set, plugin will display the local releases that can compile and run the project.
+
+if set empty, i.e `GEAS_MY_RELS=""`, plugin will display the whole release list included in the computed release window.
+
+Tip : this variable can be automatically set from kerl output :
+```
+export GEAS_MY_RELS=`kerl list builds | cut -d ',' -f 2 | tr '\n' ' '`
+```
+
+### Exclude some releases ###
+
+Alternatively, environment variable `GEAS_EXC_RELS` allow to exclude release(s) from computed release window.
+It is a blank separated list of official Erlang release names.
+
+Starting version 2.0.6, Geas will automatically exclude some notoriously buggy Erlang releases if some module/function/arity are concerned. For now only ``R16B03`` with ``syntax_tools``. A big work is to be done to collect Bohrbugs in all Erlang release README (help would be appreciated !).
+
+### Log informations ###
+
+Starting version 2.0.6, environment variable `GEAS_LOG` allow to display analyze logs.
+It is a blank separated list of log levels : `debug` `notice` `warning` `error` .
+
+If set, plugin will display logs matching log levels before compat result.
+
+if set empty, i.e `GEAS_LOG=""`, plugin will display all logs.
+
