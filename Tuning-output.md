@@ -1,3 +1,5 @@
+Output can be tuned depending some environment variables : 
+
 ### Using source code ###
 
 Since version 2.0.4, in order to be able to know what Erlang release(s) can compile a project, `geas` can use source files.
