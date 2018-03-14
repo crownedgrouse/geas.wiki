@@ -27,7 +27,7 @@ Note that if first and second values are the same, it may imply that beam(s) fil
 See [API changelog](https://github.com/crownedgrouse/geas/wiki/API-changelog) for detailed informations on API evolution.
 
 ## Example ##
-```
+```erlang
 1> geas:info(".").
 {ok,[{name,geas},
      {version,"2.0.14"},
