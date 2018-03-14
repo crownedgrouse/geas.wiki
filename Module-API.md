@@ -23,6 +23,7 @@ Note that if first and second values are the same, it may imply that beam(s) fil
    - changelog  Changelog filename if any found
    - releasenotes Releasenotes filename if any found
    - driver  (boolean) Project need to compile C code for a driver or a port
+   - patches (version >= 2.0.14) List of patches detected
 
 See [API changelog](https://github.com/crownedgrouse/geas/wiki/API-changelog) for detailed informations on API evolution.
 
