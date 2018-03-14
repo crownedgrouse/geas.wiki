@@ -30,53 +30,56 @@ See [API changelog](https://github.com/crownedgrouse/geas/wiki/API-changelog) fo
 ```
 1> geas:info(".").
 {ok,[{name,geas},
-     {version,"2.0.0-alpha"},
+     {version,"2.0.14"},
      {description,"Guess Erlang Application Scattering"},
      {type,lib},
-     {datetime,{2015,5,14,10,56,42}},
-     {native,true},
+     {datetime,undefined},
+     {native,false},
      {arch,x86},
-     {os,{unix,linux,"3.13.0"}},
+     {os,{unix,linux,"4.4.0"}},
      {word,32},
-     {compile,"5.0.3"},
-     {erlang,{"17.4","17.4.1","18.0-rc1"}},
-     {compat,{"R15","R15","18.1","18.1"}},
+     {compile,"7.1.5"},
+     {erlang,{"20.3","20.3","20.3"}},
+     {compat,{"R15","R15","20.3","20.3"}},
      {author,"Eric Pailleau <geas@crownedgrouse.com>"},
-     {vcs,{git,"52f7ea4b3c29aa16e337cfd632f786a39d7ecada",
-               "https://github.com/crownedgrouse/geas.git"}},
+     {vcs,{git,"dee94b64286709dd1b87b2ee7cfa42ef6b4c1e18",
+               "https://github.com:crownedgrouse/geas.git"}},
      {maintainer,"crownedgrouse  <hidden@hidden>"},
      {changelog,undefined},
      {releasenotes,undefined},
-     {driver,false}]}
+     {driver,false},
+     {patches,[]}]}
 
 2> geas:what("ebin").
 {ok,[{name,geas},
-     {version,"2.0.0-alpha"},
+     {version,"2.0.14"},
      {description,"Guess Erlang Application Scattering"},
      {type,lib},
-     {datetime,{2015,5,17,20,43,8}},
-     {native,true},
+     {datetime,undefined},
+     {native,false},
      {arch,x86},
-     {os,{unix,linux,"3.13.0"}},
+     {os,{unix,linux,"4.4.0"}},
      {word,32},
-     {compile,"5.0.3"},
-     {erlang,{"17.4","17.4.1","18.0-rc1"}},
-     {compat,{"R15","R15","18.1","18.1"}},
-     {author,"Eric Pailleau <geas@crownedgrouse.com>"}]}
+     {compile,"7.1.5"},
+     {erlang,{"20.3","20.3","20.3"}},
+     {compat,{"R15","R15","20.3","20.3"}},
+     {author,"Eric Pailleau <geas@crownedgrouse.com>"},
+     {patches,[]}]}
 
 3> geas:what("ebin/geas.beam").
 {ok,[{name,geas},
-     {version,18399160843177623545190499738944067018},
+     {version,287286685447451634473503522901465731730},
      {type,lib},
-     {datetime,{2015,5,17,20,43,8}},
-     {native,true},
+     {datetime,undefined},
+     {native,false},
      {arch,x86},
-     {os,{unix,linux,"3.13.0"}},
+     {os,{unix,linux,"4.4.0"}},
      {word,32},
-     {compile,"5.0.3"},
-     {erlang,{"17.4","17.4.1","18.0-rc1"}},
-     {compat,{"R15","R15","18.1","18.1"}},
-     {author,"Eric Pailleau <geas@crownedgrouse.com>"}]}
+     {compile,"7.1.5"},
+     {erlang,{"20.3","20.3","20.3"}},
+     {compat,{"R15","R15","20.3","20.3"}},
+     {author,"Eric Pailleau <geas@crownedgrouse.com>"},
+     {patches,[]}]}
 
 4> geas:offending("test.beam").
 {ok,{[{"R16B01",[{application,ensure_all_started,1}]}],[]}}
