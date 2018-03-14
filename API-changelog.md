@@ -1,4 +1,4 @@
-### [WIP] Release >= 2.0.13 ###
+### [WIP] Release >= 2.0.14 ###
 Information displayed depending environment variables are slightly changed.
 A single capital letter is now used as tag.
 * T = Total (All releases inside computed window)
