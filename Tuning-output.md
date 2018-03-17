@@ -29,7 +29,7 @@ It is a blank separated list of official Erlang release names.
 
 ### Discard some releases ###
 
-Starting version 2.0.6, Geas will automatically exclude some notoriously buggy Erlang releases if some module/function/arity are concerned. For now only ``R16B03`` with ``syntax_tools``. Set `GEAS_DISC_RELS` to 0 in order to disable this feature.
+Starting version 2.0.6, Geas will automatically exclude some notoriously buggy Erlang releases if some module/function/arity are concerned. For now only ``R16B03`` with ``syntax_tools``. Set `GEAS_DISC_RELS` to 1 in order to show discarded releases on output.
 A big work is to be done to collect Bohrbugs in all Erlang release README (help would be appreciated !).
 
 ### Log informations ###
