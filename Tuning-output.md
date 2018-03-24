@@ -36,7 +36,8 @@ A big work is to be done to collect Bohrbugs in all Erlang release README (help 
 
 Starting version 2.0.6, environment variable `GEAS_LOG` allow to display analyze logs.
 It is a blank separated list of log levels : `debug` `notice` `warning` `error` .
-Since 2.0.14 another log level `tip` is available and give more informations on why patche is recommended.
+
+Since 2.0.14 another log level `tip` is available and give more informations on why patche is recommended. As well since this version, log level `notice` give the list of erlang application used in the global project.
 
 If set, plugin will display logs matching log levels before compat result.
 
