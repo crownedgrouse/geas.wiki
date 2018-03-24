@@ -1,4 +1,4 @@
-### [WIP] Release >= 2.0.14 ###
+### Release >= 2.0.14 ###
 Information displayed depending environment variables are slightly changed.
 A single capital letter is now used as tag.
 * T = Total (All releases inside computed window)
@@ -15,6 +15,8 @@ New tag shown when using `GEAS_TIPS=1`
 A new process dictionary entry is now available after compat run :
 
 - geas_apps : lists of Erlang applications detected
+
+Logs are now print on standard error output, and can then be redirected in a file if necessary.
 
 ### Release >= 2.0.12 ###
 BEAM format starting 20.0 add new chunk types "AtU8" and "Dbgi". Geas handle this correctly.
