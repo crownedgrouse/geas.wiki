@@ -12,6 +12,10 @@ New tag shown when using `GEAS_TIPS=1`
 
 * R = Recommended (Patches that should be applied, because code is using module impacted by a patch for current version)
 
+A new process dictionary entry is now available after compat run :
+
+- geas_apps : lists of Erlang applications detected
+
 ### Release >= 2.0.12 ###
 BEAM format starting 20.0 add new chunk types "AtU8" and "Dbgi". Geas handle this correctly.
 
