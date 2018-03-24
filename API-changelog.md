@@ -1,4 +1,4 @@
-### Release >= 2.0.14 ###
+### Release >= 2.1 ###
 Information displayed depending environment variables are slightly changed.
 A single capital letter is now used as tag.
 * T = Total (All releases inside computed window)
