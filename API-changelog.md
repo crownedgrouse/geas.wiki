@@ -16,7 +16,7 @@ A new process dictionary entry is now available after compat run :
 
 - geas_apps : lists of Erlang applications detected
 
-Logs are now print on standard error output, and can then be redirected in a file if necessary.
+Logs are now printed on standard error output, and can then be redirected in a file if necessary.
 
 ### Release >= 2.0.12 ###
 BEAM format starting 20.0 add new chunk types "AtU8" and "Dbgi". Geas handle this correctly.
