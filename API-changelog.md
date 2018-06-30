@@ -1,3 +1,7 @@
+### Release >= 2.2 ###
+As CORBA module(s) was moved from core Erlang, those modules are now marked as removed in Geas database.
+This may change in future.
+
 ### Release >= 2.1 ###
 Information displayed depending environment variables are slightly changed.
 A single capital letter is now used as tag.
