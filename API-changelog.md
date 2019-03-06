@@ -1,6 +1,6 @@
 ### [WIP] Release >= 2.5 dev branch ###
 Geas version is now displayed in output (upper right).
-Application/module versions are now displayed in output on right side ( vsn in .app file, otherwise module vsn attribute (limited to 20 chars), as well global project version.
+Application/module versions are now displayed in output on right side ( vsn in .app file, otherwise module vsn attribute (limited to 20 chars)), as well global project version.
 Patches list (P) is now sorted lower to higher versions, like recommended patch list (R).
 
 TODO : Let erlang.mk and rebar3 exit 1 if current version is incompatible with release window, and exit 2 if release window do not match a required version range.
