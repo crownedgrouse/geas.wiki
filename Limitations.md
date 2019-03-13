@@ -25,3 +25,6 @@ Module compilation and load at project runtime is not covered by `geas` analyze.
 For now, no attempts are done to understand the code.
 So even if a function call is protected by a `catch` to test existence and maybe use an alternative, `geas` won't care.
 This may change in futur versions.
+
+Note : this can cause "absurd" results in some case where lowest Erlang version is higher than highest version found (for exemple Min = 19.3  and Max = 18.3 ).
+Starting version 2.5, those result will be ignored and log warning raised. Another work will be needed to understand some test in code to get rid of this issue.
