@@ -3,13 +3,10 @@ Geas version is now displayed in output (upper right).
 Application/module versions are now displayed in output on right side ( vsn in .app file, otherwise module vsn attribute (limited to 20 chars)), as well global project version.
 Patches list (P) is now sorted lower to higher versions, like recommended patch list (R).
 
-geas:what/1 is returning two new tuples : 
+geas:what/1 is returning a new tuple : 
 ```
    {max_opcode, _Integer_}, % Max opcode declared in Beam file
-   {beam_compat, _Boolean_} % Opcode compatibility of current Erlang release with this Beam file
 ```
-Beam opcode compatibility tells if 
-
 
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
