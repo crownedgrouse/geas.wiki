@@ -28,3 +28,5 @@ This may change in futur versions.
 
 Note : this can cause "absurd" results in some case where lowest Erlang version is higher than highest version found (for example Min = 19.3  and Max = 18.3 ).
 Starting version 2.5, those results will be ignored and log warning raised. Another work will be needed to understand some test in code to get rid of this issue.
+
+If `geas` detects that a dependency is using a function not anymore existing, this does not imply that your project will not work, as this function is maybe not used by your project or by the dependency itself in the context of your project. But this will warn you that it is a potential issue, and a newer version, or a PR maybe useful for this dependency.
