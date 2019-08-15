@@ -1,6 +1,9 @@
-### [WIP] Release >= 2.6 dev branch ###
-
+### [WIP] Release >= 2.7 dev branch ###
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
+
+### [WIP] Release >= 2.6 dev branch ###
+Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, for plugin. 
+For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{geas_range, ">=19.2 || <21.3"}]}`.
 
 ### [WIP] Release >= 2.5 dev branch ###
 Geas version is now displayed in output (upper right).
@@ -11,10 +14,9 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
-
 erlang.mk and rebar3 plugin are now : 
 * exit 1 if current version is incompatible with release window
-* exit 2 if release window do not match a required version range
+* exit 2 if release window do not match a required semver version range set with `GEAS_RANGE`
 * exit 3 if Beam file is incompatible with current Erlang release (either by not be able to load Beam file, or if maximum opcode is higher in Beam file).
 
 ### Release >= 2.2 ###
