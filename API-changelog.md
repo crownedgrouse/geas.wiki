@@ -14,10 +14,12 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
-erlang.mk and rebar3 plugin are now : 
-* exit 1 if current version is incompatible with release window.
-* exit 2 if release window do not match a required semver version range set with `GEAS_RANGE`.
-* exit 3 if Beam file is incompatible with current Erlang release (missing chunk) or if maximum opcode is higher in Beam file. (May work by recompiling source)
+erlang.mk plugin is exiting now : 
+* 1 if current version is incompatible with release window.
+* 2 if release window do not match a required semver version range set with `GEAS_RANGE`.
+* 3 if Beam file is incompatible with current Erlang release (missing chunk) or if maximum opcode is higher in Beam file. (May work by recompiling source)
+
+rebar3 plugin can only exit 1 for now, but explicit messages are printed for different cases listed upper.
 
 ### Release >= 2.2 ###
 As CORBA module(s) was moved from core Erlang, those modules are now marked as removed in Geas database.
