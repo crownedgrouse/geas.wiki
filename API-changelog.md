@@ -1,3 +1,7 @@
+### [WIP] Release >= 2.6 dev branch ###
+
+"Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
+
 ### [WIP] Release >= 2.5 dev branch ###
 Geas version is now displayed in output (upper right).
 Application/module versions are now displayed in output on right side ( vsn in .app file, otherwise module vsn attribute (limited to 20 chars)), as well global project version.
@@ -8,10 +12,10 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
 
-"Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
-
-TODO : Let erlang.mk and rebar3 exit 1 if current version is incompatible with release window, exit 2 if release window do not match a required version range, and exit 3 if Beam file is incompatible with current Erlang release (either by not be able to load Beam file, or if maximum opcode is higher in Beam file).
-
+erlang.mk and rebar3 plugin are now : 
+* exit 1 if current version is incompatible with release window
+* exit 2 if release window do not match a required version range
+* exit 3 if Beam file is incompatible with current Erlang release (either by not be able to load Beam file, or if maximum opcode is higher in Beam file).
 
 ### Release >= 2.2 ###
 As CORBA module(s) was moved from core Erlang, those modules are now marked as removed in Geas database.
