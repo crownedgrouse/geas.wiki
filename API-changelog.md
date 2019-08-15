@@ -2,8 +2,8 @@
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
 ### [WIP] Release >= 2.6 dev branch ###
-Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, for plugin. 
-For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{geas_range, ">=19.2 || <21.3"}]}`.
+Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, without `geas_` prefix, for plugin. 
+For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{range, ">=19.2 || <21.3"}]}`.
 
 ### [WIP] Release >= 2.5 dev branch ###
 Geas version is now displayed in output (upper right).
