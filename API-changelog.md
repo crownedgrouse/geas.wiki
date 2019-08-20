@@ -19,7 +19,8 @@ Environment variable `GEAS_RANGE` allow to set a required range of version for t
 erlang.mk and rebar plugins are now exiting : 
 * 1 if current version is incompatible with release window.
 * 2 if release window do not match a required semver version range set with `GEAS_RANGE`.
-* 3 if Beam file is incompatible with current Erlang release (missing chunk) or if maximum opcode is higher in Beam file. (May work by recompiling source)
+* 3 if Beam file is incompatible with current Erlang/OTP release (missing chunk). (May work by recompiling source)
+* 4 if maximum opcode is higher in Beam file than current Erlang/OTP release. (May work by recompiling source)
 
 ### Release >= 2.2 ###
 As CORBA module(s) was moved from core Erlang, those modules are now marked as removed in Geas database.
