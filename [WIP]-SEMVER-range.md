@@ -1,0 +1,10 @@
+# Setting a SEMVER Range
+
+Since version 2.5, a SEMVER range can be set by exporting an environment variable `GEAS_RANGE`.
+
+Any SEMVER syntax can be used. But note that old release versions will be internally mapped to syntaxically correct SEMVER version, on the fly. 
+
+For instance R16B will be transcoded to 16.2.0 .
+This imply that `GEAS_RANGE=">R16B <21.2"` will be understood even if first term is invalid from SEMVER perspective.
+
+If the project release window is not matching range, an error will be raised and plugins will exit code 2.
