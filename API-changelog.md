@@ -6,20 +6,20 @@ Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule ato
 For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{range, ">=19.2 || <21.3"}]}`.
 
 ### [WIP] Release >= 2.5 dev branch ###
-Geas version is now displayed in output (upper right).
-Application/module versions are now displayed in output on right side ( vsn in .app file, otherwise module vsn attribute (limited to 20 chars)), as well global project version.
+Geas, modules and project versions are now displayed on right side of output (limited to 20 chars).
+
 Patches list (P) is now sorted lower to higher versions, like recommended patch list (R).
 
 `geas:what/1` is returning a new tuple with maximum opcode declared in Beam file: 
 ```
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
-erlang.mk plugin is exiting now : 
+Environment variable `GEAS_RANGE` allow to set a required range of version for the project.
+
+erlang.mk and rebar plugins are now exiting : 
 * 1 if current version is incompatible with release window.
 * 2 if release window do not match a required semver version range set with `GEAS_RANGE`.
 * 3 if Beam file is incompatible with current Erlang release (missing chunk) or if maximum opcode is higher in Beam file. (May work by recompiling source)
-
-rebar3 plugin can only exit 1 for now, but explicit messages are printed for different cases listed upper.
 
 ### Release >= 2.2 ###
 As CORBA module(s) was moved from core Erlang, those modules are now marked as removed in Geas database.
