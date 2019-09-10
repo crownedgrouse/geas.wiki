@@ -8,3 +8,10 @@ For instance R16B will be transcoded to 16.2.0 .
 This imply that `GEAS_RANGE=">R16B <21.2"` will be understood even if first term is invalid from SEMVER perspective.
 
 If the project release window is not matching range, an error will be raised and plugins will raise an error code 2.
+
+## Supported syntaxes
+* ^ and ~ approximative version
+* Hyphenated range
+* Combining range (and + or)
+
+For more details see [samovar](https://github.com/crownedgrouse/samovar) documentation.
