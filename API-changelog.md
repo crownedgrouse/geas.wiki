@@ -16,7 +16,11 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
 Environment variable `GEAS_RANGE` allow to set a required range of version for the project.
 
-erlang.mk and rebar plugins are now exiting : 
+erlang.mk and rebar plugins are now exiting non zero on error.
+
+GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. Rebar is now exiting below code as exit code in case of error.
+
+Error codes are :
 * 1 if current version is incompatible with release window.
 * 2 if release window do not match a required semver version range set with `GEAS_RANGE`.
 * 3 if Beam file is incompatible with current Erlang/OTP release (missing chunk). (May work by recompiling source)
