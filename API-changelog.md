@@ -18,7 +18,7 @@ Environment variable `GEAS_RANGE` allow to set a required range of version for t
 
 *POTENTIAL INCOMPATIBILITY*
 
-erlang.mk plugin exit 2 on error.
+erlang.mk plugin now exit 2 on error.
 GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. 
 
 Rebar plugin is now exiting below code as exit code in case of error.
