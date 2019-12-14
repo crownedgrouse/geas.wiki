@@ -14,8 +14,9 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
-Environment variable `GEAS_RANGE` allow to set a required range of version for the project.
+Environment variable `GEAS_RANGE` allow to set a required range of version for the project. Goal is to let use geas plugin in your CI process. 
 
+* POTENTIAL INCOMPATIBILITY *
 erlang.mk plugin exit 2 on error.
 GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. 
 
