@@ -14,7 +14,7 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
    {max_opcode, Integer}, % Max opcode declared in Beam file
 ```
-Environment variable `GEAS_RANGE` allow to set a required range of version for the project. Goal is to let use geas plugin in your CI process. 
+Environment variable `GEAS_RANGE` allow to set a required range of version for the project. Goal is to let use geas plugin in your CI process by exiting non zero on error. 
 
 *POTENTIAL INCOMPATIBILITY*
 
