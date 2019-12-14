@@ -5,7 +5,7 @@
 Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, without `geas_` prefix, for plugin. 
 For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{range, ">=19.2 || <21.3"}]}`.
 
-### [WIP] Release >= 2.5 dev branch ###
+### Release >= 2.5 ###
 Geas, modules and project versions are now displayed on right side of output (limited to 20 chars).
 
 Patches list (P) is now sorted lower to higher versions, like recommended patch list (R).
@@ -16,9 +16,10 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
 Environment variable `GEAS_RANGE` allow to set a required range of version for the project.
 
-erlang.mk and rebar plugins are now exiting non zero on error.
+erlang.mk plugin exit 2 on error.
+GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. 
 
-GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. Rebar is now exiting below code as exit code in case of error.
+Rebar plugin is now exiting below code as exit code in case of error.
 
 Error codes are :
 * 1 if current version is incompatible with release window.
