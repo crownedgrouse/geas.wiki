@@ -16,7 +16,8 @@ Patches list (P) is now sorted lower to higher versions, like recommended patch 
 ```
 Environment variable `GEAS_RANGE` allow to set a required range of version for the project. Goal is to let use geas plugin in your CI process. 
 
-* POTENTIAL INCOMPATIBILITY *
+*POTENTIAL INCOMPATIBILITY*
+
 erlang.mk plugin exit 2 on error.
 GNU `make` is always exiting 2 on error, but below error codes are written in logs in case of error. 
 
