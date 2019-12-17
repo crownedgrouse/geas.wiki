@@ -60,9 +60,9 @@ For instance :
 
 `T = R16B R16B01 R16B02 R16B03 R16B03-1 17.0 17.1 17.3 17.4 17.5 18.0 18.1` 
 
-OK if `GEAS_RANGE=">=R16 < 18.2"`
+OK if `GEAS_RANGE=">=R16 <18.2"`
 
-Failure if `GEAS_RANGE=">=17.0 < 18.0"`
+Failure if `GEAS_RANGE=">=17.0 <18.0"`
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code.
 
