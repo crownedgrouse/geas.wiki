@@ -50,4 +50,12 @@ Only 'useful' patches are proposed if project code is using an application/modul
 
 See also log level `tip`.
 
+### SEMVER Range ###
+
+Starting version 2.5, environment variable `GEAS_RANGE` allow to set a semver syntax range for you project. Plugin will exit non zero in case of error (exit code 2 for both erlang.mk and rebar3).
+
+For instance, `GEAS_RANGE=">18.0 <=21.2"` will cause an error if code require a function firstly used in OTP 19.0.
+
+This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code.
+
 
