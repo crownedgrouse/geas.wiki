@@ -54,7 +54,15 @@ See also log level `tip`.
 
 Starting version 2.5, environment variable `GEAS_RANGE` allow to set a semver syntax range for your project. Plugin will exit non zero in case of error (exit code 2 for both erlang.mk and rebar3).
 
-For instance, `GEAS_RANGE=">18.0 <=21.2"` will cause an error if code require a function firstly used in OTP 19.0.
+Check will be OK if **all the releases compatibles** (Release list in tags L or T) **are in the range**.
+
+For instance : 
+
+`T = R16B R16B01 R16B02 R16B03 R16B03-1 17.0 17.1 17.3 17.4 17.5 18.0 18.1` 
+
+OK if `GEAS_RANGE=">=R16 < 18.2"`
+
+Failure if `GEAS_RANGE=">=17.0 < 18.0"`
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code.
 
