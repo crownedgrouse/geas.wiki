@@ -9,6 +9,8 @@ This imply that `GEAS_RANGE=">R16B <21.2"` will be understood even if first term
 
 If the project release window is not matching range, an error will be raised and plugins will raise an error code 2.
 
+See also [Tuning output](https://github.com/crownedgrouse/geas/wiki/Tuning-output#semver-range)
+
 ## Supported syntaxes
 * ^ and ~ approximative version
 * Hyphenated range
