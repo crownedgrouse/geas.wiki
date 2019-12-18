@@ -66,4 +66,6 @@ Failure if `GEAS_RANGE=">=17.0 <18.0"`
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code.
 
+Note: another variable `GEAS_FRAME` will be soon added, in order to reverse check approach. In such case it will be OK if semver range is included inside all releases compatibles. (Former example would give reverse result).
+
 
