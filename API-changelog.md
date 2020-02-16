@@ -2,6 +2,16 @@
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
 ### [WIP] Release >= 2.6 dev branch ###
+New environment variables : 
+* `GEAS_FRAME` : string. Set a semver range for release frame check. 
+* `GEAS_UPDATE` : boolean. Ask to update `otp_versions.table` from erlang repository on github.
+* `GEAS_HTTP_OPTS` : string. Erlang term as string for httpc client options (proxy, etc...)
+
+`GEAS_FRAME` is a semver range to be included in the release window computed. It is someway the opposite of `GEAS_RANGE`, and probably what most users expected for version control.
+BTW, both range and frame can be used at same time, but both must succeed for an exit 0.
+
+Patch analyse is using `otp_versions.table` in `geas` private directory. Unfortunately this was requiring to release a Geas version at all new erlang patch published by OTP team. Using `GEAS_UPDATE=1`, or by simply remove this file in Geas private dir, will download the last current version of this file locally. `GEAS_HTTP_OPTS` will allow to pass (proxy ?) options to `httpc:set_options/1` under an Erlang term as a string, with a final dot like in config files.
+
 Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, without `geas_` prefix, for plugin. 
 For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{range, ">=19.2 || <21.3"}]}`.
 
