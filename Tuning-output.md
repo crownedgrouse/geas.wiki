@@ -58,6 +58,14 @@ Check will be OK if **all the official releases inside semver frame are in the c
 
 This mean that check will be OK if project window is equal or larger than the Semver frame. 
 
+For instance : 
+
+`T = R16B R16B01 R16B02 R16B03 R16B03-1 17.0 17.1 17.3 17.4 17.5 18.0 18.1` 
+
+OK if `GEAS_FRAME=">=17 <=18.0"`
+
+Failure if `GEAS_FRAME=">=17.0 <19.0"`
+
 To be used to guarantee that the project is able to run inside a release frame.
 See next variable to impose a range. 
 
