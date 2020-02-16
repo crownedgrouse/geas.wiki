@@ -50,6 +50,19 @@ Only 'useful' patches are proposed if project code is using an application/modul
 
 See also log level `tip`.
 
+### SEMVER Frame ###
+
+Starting version 2.6, environnement variable `GEAS_FRAME` allow to set a Semver syntax frame for your project. Plugin will exit non zero in case of error (exit code 2 for erlang.mk and 5 for rebar3).
+
+Check will be OK if **all the official releases inside semver frame are in the computed release window**.
+
+This mean that check will be OK if project window is equal or larger than the Semver frame. 
+
+To be used to guarantee that the project is able to run inside a release frame.
+See next variable to impose a range. 
+
+This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
+
 ### SEMVER Range ###
 
 Starting version 2.5, environment variable `GEAS_RANGE` allow to set a semver syntax range for your project. Plugin will exit non zero in case of error (exit code 2 for both erlang.mk and rebar3).
@@ -64,8 +77,6 @@ OK if `GEAS_RANGE=">=R16 <18.2"`
 
 Failure if `GEAS_RANGE=">=17.0 <18.0"`
 
-This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code.
-
-Note: another variable `GEAS_FRAME` will be soon added, in order to reverse check approach. In such case it will be OK if semver range is included inside all releases compatibles. (Former example would give reverse result).
+This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
 
 
