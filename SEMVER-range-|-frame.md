@@ -13,7 +13,7 @@ FFFFFFFFFFF                                     KO
      WWWWWWWWWWWWWWWWWWWWW
         FFFFFFFFFFFFF                           OK
 
-                 RRRRRRRRRRRRRRR                OK
+                 RRRRRRRRRRRRRRR                KO
      WWWWWWWWWWWWWWWWWWWWW
                  FFFFFFFFFFFFFFF                KO
 
