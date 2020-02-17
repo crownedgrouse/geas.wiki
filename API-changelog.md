@@ -15,7 +15,7 @@ Patch analyze is using `otp_versions.table` in `geas` private directory. Unfortu
 Environment variables `GEAS_*` can now be set in `rebar.config` in minuscule atoms, without `geas_` prefix, for plugin. 
 For exemple : `GEAS_RANGE=">=19.2 || < 21.3"` can be written as  `{geas, [{range, ">=19.2 || <21.3"}]}`.
 
-`geas` is now aware of caller, rebar3 or erlang.mk, and select right beam files, even if both tools are used locally.
+`geas` is now aware of caller, rebar3 or erlang.mk, and select right beam files, even if both tools are used locally, with directories _build/, deps/ and ebin/.
 
 ### Release >= 2.5 ###
 Geas, modules and project versions are now displayed on right side of output (limited to 20 chars).
