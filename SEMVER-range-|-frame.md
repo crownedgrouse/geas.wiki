@@ -5,25 +5,25 @@
 * F=Frame
 
 ```
-RRRRRRRRRRR                                     KO
+RRRRRRRRRRR                                     Failure
      WWWWWWWWWWWWWWWWWWWWW
-FFFFFFFFFFF                                     KO
+FFFFFFFFFFF                                     Failure
 
-        RRRRRRRRRRRRR                           KO
+        RRRRRRRRRRRRR                           Failure
      WWWWWWWWWWWWWWWWWWWWW
         FFFFFFFFFFFFF                           OK
 
-                 RRRRRRRRRRRRRRR                KO
+                 RRRRRRRRRRRRRRR                Failure
      WWWWWWWWWWWWWWWWWWWWW
-                 FFFFFFFFFFFFFFF                KO
+                 FFFFFFFFFFFFFFF                Failure
 
   RRRRRRRRRRRRRRRRRRRRRRRRRRRRR                 OK
      WWWWWWWWWWWWWWWWWWWWW
          FFFFFFFFFFFFFF                         OK
 
-         RRRRRRRRRRRRR                          KO
+         RRRRRRRRRRRRR                          Failure
      WWWWWWWWWWWWWWWWWWWWW
-  FFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 KO
+  FFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 Failure
 ```
 
 # Setting a SEMVER Range or/and Frame
