@@ -24,7 +24,12 @@ FFFFFFFFFFF                                     Failure
          RRRRRRRRRRRRR                          Failure
      WWWWWWWWWWWWWWWWWWWWW
   FFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 Failure
+
+     RRRRRRRRRRRRRRRRRRRRR                      OK
+     WWWWWWWWWWWWWWWWWWWWW
+     FFFFFFFFFFFFFFFFFFFFF                      OK
 ```
+In short : A Frame must be equal or included in Window, and a Range must be equal or larger than Window.
 
 # Setting a SEMVER Range or/and Frame
 
