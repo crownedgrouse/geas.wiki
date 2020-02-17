@@ -71,6 +71,8 @@ See next variable to impose a range.
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
 
+See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-%7C-frame)
+
 ### SEMVER Range ###
 
 Starting version 2.5, environment variable `GEAS_RANGE` allow to set a semver syntax range for your project. Plugin will exit non zero in case of error (exit code 2 for both erlang.mk and rebar3).
@@ -86,5 +88,7 @@ OK if `GEAS_RANGE=">=R16 <18.2"`
 Failure if `GEAS_RANGE=">=17.0 <18.0"`
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
+
+See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-%7C-frame)
 
 
