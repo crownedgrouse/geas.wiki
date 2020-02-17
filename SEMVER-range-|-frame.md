@@ -31,7 +31,12 @@ FFFFFFFFFFF                                     Failure
 
      RRRRRRR       RRRRRRR                      Failure
      WWWWWWWWWWWWWWWWWWWWW                              } Failure
+     FFFFFFFF      FFFFFFF                      OK
+
+  RRRRRRRR           RRRRRRRRR                  Failure
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
   FFFFFFFF           FFFFFFFFF                  Failure
+
 
   R  RRRRRRRRRRRRRRRRRRRRR   R                  OK
      WWWWWWWWWWWWWWWWWWWWW                              } Failure
