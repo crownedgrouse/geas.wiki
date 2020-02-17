@@ -24,9 +24,9 @@ For more details see [samovar](https://github.com/crownedgrouse/samovar) documen
 
 ## Behavior between range and frame
 
-W=Release Window of project
-R=Range
-F=Frame
+* W=Release Window of project
+* R=Range
+* F=Frame
 
 ```
 RRRRRRRRRRR                                     KO
