@@ -1,4 +1,4 @@
-# Setting a SEMVER Range
+# Setting a SEMVER Range or/and Frame
 
 Since version 2.5, a SEMVER range can be set by exporting an environment variable `GEAS_RANGE`.
 
