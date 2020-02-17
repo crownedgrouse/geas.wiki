@@ -6,35 +6,35 @@
 
 ```
 RRRRRRRRRRR                                     Failure
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
 FFFFFFFFFFF                                     Failure
 
         RRRRRRRRRRRRR                           Failure
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
         FFFFFFFFFFFFF                           OK
 
                  RRRRRRRRRRRRRRR                Failure
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
                  FFFFFFFFFFFFFFF                Failure
 
   RRRRRRRRRRRRRRRRRRRRRRRRRRRRR                 OK
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } OK
          FFFFFFFFFFFFFF                         OK
 
          RRRRRRRRRRRRR                          Failure
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
   FFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 Failure
 
      RRRRRRRRRRRRRRRRRRRRR                      OK
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } OK
      FFFFFFFFFFFFFFFFFFFFF                      OK
 
      RRRRRRR       RRRRRRR                      Failure
-     WWWWWWWWWWWWWWWWWWWWW
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
   FFFFFFFF           FFFFFFFFF                  Failure
 
   R  RRRRRRRRRRRRRRRRRRRRR   R                  OK
-     WWWWWWWWWWWWWWWWWWWWW   
+     WWWWWWWWWWWWWWWWWWWWW                              } Failure
   F  FFFFFFFFFFFFFFFFFFFFF   F                  Failure
 ```
 In short : A Frame must be equal or included in Window, and a Range must be equal or larger than Window.
