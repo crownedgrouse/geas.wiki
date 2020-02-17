@@ -1,6 +1,8 @@
 ### [WIP] Release >= 2.7 dev branch ###
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
+rebar3 profiles handling.
+
 ### [WIP] Release >= 2.6 dev branch ###
 New environment variables : 
  * `GEAS_FRAME` : string. Set a semver range for release frame check. 
