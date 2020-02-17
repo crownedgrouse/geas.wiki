@@ -3,9 +3,9 @@
 
 ### [WIP] Release >= 2.6 dev branch ###
 - New environment variables : 
-* `GEAS_FRAME` : string. Set a semver range for release frame check. 
-* `GEAS_UPDATE` : boolean. Ask to update `otp_versions.table` from erlang repository on github.
-* `GEAS_HTTP_OPTS` : string. Erlang term as string for httpc client options (proxy, etc...)
+ * `GEAS_FRAME` : string. Set a semver range for release frame check. 
+ * `GEAS_UPDATE` : boolean. Ask to update `otp_versions.table` from erlang repository on github.
+ * `GEAS_HTTP_OPTS` : string. Erlang term as string for httpc client options (proxy, etc...)
 
 `GEAS_FRAME` is a semver range to be included in the release window computed. It is someway the opposite of `GEAS_RANGE`, and probably what most users expected for version control.
 BTW, both range and frame can be used at same time, but both must succeed for an exit 0.
