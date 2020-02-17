@@ -20,6 +20,10 @@ FFFFFFFFFFF                                     KO
   RRRRRRRRRRRRRRRRRRRRRRRRRRRRR                 OK
      WWWWWWWWWWWWWWWWWWWWW
          FFFFFFFFFFFFFF                         OK
+
+         RRRRRRRRRRRRR                          KO
+     WWWWWWWWWWWWWWWWWWWWW
+  FFFFFFFFFFFFFFFFFFFFFFFFFFFFF                 KO
 ```
 
 # Setting a SEMVER Range or/and Frame
