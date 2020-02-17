@@ -34,7 +34,7 @@ RRRRRRRRRRR                                     KO
 FFFFFFFFFFF                                     KO
 
         RRRRRRRRRRRRR                           KO
-     wwwwwwwwwwwwwwwwwwwww
+     WWWWWWWWWWWWWWWWWWWWW
         FFFFFFFFFFFFF                           OK
 
                  RRRRRRRRRRRRRRR                OK
