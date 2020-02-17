@@ -32,6 +32,8 @@ Since version 2.5, a SEMVER range can be set by exporting an environment variabl
 
 Since version 2.6, a SEMVER frame can be set by exporting an environment variable `GEAS_FRAME`. 
 
+Both can be used at same time, but in such case, both check need to match for a success.
+
 Any SEMVER syntax can be used. But note that old release versions will be internally mapped to syntaxically correct SEMVER version, on the fly. 
 
 For instance R16B will be transcoded to 16.2.0 .
@@ -39,7 +41,7 @@ This imply that `GEAS_RANGE=">R16B <21.2"` will be understood even if first term
 
 If the project release window is not matching range, an error will be raised and plugins will raise an error code 2.
 
-If the project release window is not matching frame, an error will be raised and plugins will raise an error code 5.
+If the project release window is not matching frame, an error will be raised and rebar3 plugin will raise an error code 5, erlang-mk always exit 2 on error (GNU make limitation).
 
 See also [Tuning output](https://github.com/crownedgrouse/geas/wiki/Tuning-output#semver-range)
 
