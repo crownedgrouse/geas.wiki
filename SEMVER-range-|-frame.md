@@ -21,3 +21,27 @@ See also [Tuning output](https://github.com/crownedgrouse/geas/wiki/Tuning-outpu
 * Combining range (and + or)
 
 For more details see [samovar](https://github.com/crownedgrouse/samovar) documentation.
+
+## Behavior between range and frame
+
+W=Release Window of project
+R=Range
+F=Frame
+
+```
+RRRRRRRRRRR                                     KO
+     WWWWWWWWWWWWWWWWWWWWW
+FFFFFFFFFFF                                     KO
+
+        RRRRRRRRRRRRR                           KO
+     wwwwwwwwwwwwwwwwwwwww
+        FFFFFFFFFFFFF                           OK
+
+                 RRRRRRRRRRRRRRR                OK
+     WWWWWWWWWWWWWWWWWWWWW
+                 FFFFFFFFFFFFFFF                KO
+
+  RRRRRRRRRRRRRRRRRRRRRRRRRRRRR                 OK
+     WWWWWWWWWWWWWWWWWWWWW
+         FFFFFFFFFFFFFF                         OK
+```
