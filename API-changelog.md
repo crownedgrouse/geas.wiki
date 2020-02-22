@@ -3,7 +3,7 @@
 
 rebar3 profiles handling.
 
-### [WIP] Release >= 2.6 dev branch ###
+### Release >= 2.6 ###
 New environment variables : 
  * `GEAS_FRAME` : string. Set a semver range for release frame check. 
  * `GEAS_UPDATE` : boolean. Ask to update `otp_versions.table` from erlang repository on github.
