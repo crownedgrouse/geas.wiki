@@ -73,7 +73,7 @@ See next variable to impose a range.
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
 
-See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-%7C-frame)
+See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-and-frame) 
 
 ### SEMVER Range ###
 
@@ -91,6 +91,5 @@ Failure if `GEAS_RANGE=">=17.0 <18.0"`
 
 This feature can be used in CI tools scripts in order to check non regression in Release window by introducing some code. 
 
-See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-%7C-frame)
-
+See also [Behavior difference between range and frame](https://github.com/crownedgrouse/geas/wiki/SEMVER-range-and-frame) 
 
