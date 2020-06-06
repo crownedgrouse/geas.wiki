@@ -1,6 +1,6 @@
 ## Output can be tuned depending some environment variables ##
 
-Note : Since version 2.6, environment variables GEAS_* can be set in rebar.config in minuscule atoms, without `geas_` prefix, for plugin. For example : `GEAS_RANGE=">=19.2 < 21.3"` can be written as `{geas, [{range, ">=19.2 <21.3"}]}`. Boolean values can be Erlang boolean.
+Note : Since version 2.6, environment variables GEAS_* can be set in rebar.config in minuscule atoms, without `geas_` prefix, for plugin. For example : `GEAS_RANGE=">=19.2 <21.3"` can be written as `{geas, [{range, ">=19.2 <21.3"}]}`. Boolean values can be Erlang boolean.
 
 ### Using source code ###
 
