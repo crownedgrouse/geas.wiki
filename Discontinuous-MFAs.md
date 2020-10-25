@@ -1,4 +1,4 @@
-_Geas database includes all exported MFAs, including undocumented ones. It is not recommended to use undocumented functions. _
+_Geas database includes all exported MFAs, including undocumented ones. It is not recommended to use undocumented functions._
 
 _Here is below the list of discontinuous MFAs_
 
