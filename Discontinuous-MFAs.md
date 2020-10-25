@@ -1,5 +1,7 @@
 _Geas database includes all exported MFAs, including undocumented ones._
+
 _It is not recommended to use undocumented functions. _
+
 _Here is below the list of discontinuous MFAs_
 
 # Dicontinuous MFAs
