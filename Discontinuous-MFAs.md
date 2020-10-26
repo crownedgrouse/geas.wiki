@@ -2,7 +2,7 @@ _Geas database includes all exported MFAs, including undocumented ones. It is no
 
 _Here is below the list of discontinuous MFAs_
 
-# Dicontinuous MFAs
+# Discontinuous MFAs
 
 ```erlang
 beam_asm:module/4 : ">=R15 <=19.3 || >=21.0 <=23.0"
