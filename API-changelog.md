@@ -1,7 +1,13 @@
-### [WIP] Release >= 2.8 dev branch ###
+### [WIP] Release >= 3.0 dev branch ###
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
 rebar3 profiles handling.
+
+### Release >= 2.9 ###
+New environment variable : 
+ * `GEAS_GUILTY` : boolean. Set to "1" to display legacy full guilty list. Set to "0" or unset to display new default concise guilty list.
+
+Geas display now a more concise guilty list, with only MFA causing the window reduction. Use new environment variable to get the legacy.
 
 ### Release >= 2.7 ###
 Major rewrite and new geas_db database format including semver string of (possibly non continue) versions of exported MFAs.
