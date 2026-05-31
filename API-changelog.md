@@ -9,6 +9,8 @@ Fix a case where concise guilty list was empty while it shouldn't.
 
 Do not try to treat "guilty" list when Min is higher than Max (waiting a better handling of this case). In such case, exit with a new code 6 "The release window cannot be found or appears to be invalid".
 
+Remove rebar3 plugins from analyze.
+
 ### Release >= 2.9 ###
 New environment variable : 
  * `GEAS_GUILTY` : boolean. Set to "1" to display legacy full guilty list. Set to "0" or unset to display new default concise guilty list.
