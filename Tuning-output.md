@@ -2,6 +2,10 @@
 
 Note : Since version 2.6, environment variables GEAS_* can be set in rebar.config in minuscule atoms, without `geas_` prefix, for plugin. For example : `GEAS_RANGE=">=19.2 <21.3"` can be written as `{geas, [{range, ">=19.2 <21.3"}]}`. Boolean values can be Erlang boolean.
 
+### rebar3 profile ###
+
+Since version 2.11.0, environment variable `GEAS_PROFILE` allow to set which rebar3 profile to analyze, or default to "default". No check is done to verify that profile is existing.
+
 ### Using source code ###
 
 Since version 2.0.4, in order to be able to know what Erlang release(s) can compile a project, `geas` can use source files.
