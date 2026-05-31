@@ -1,7 +1,13 @@
 ### [WIP] Release >= 3.0 dev branch ###
 "Absurd" results, due to some code testing function presence for example, will be discarded from result, a log warning raised and "?" set in output for Min and Max for related module.
 
-rebar3 profiles handling.
+### Release >= 2.10 ###
+New environment variable : 
+ * `GEAS_PROFILE` : Precise which rebar3 profile to use in analyze, otherwise default to "default".
+
+Fix a case where concise guilty list was empty while it shouldn't.
+
+Do not try to treat "guilty" list when Min is higher than Max (waiting a better handling of this case). In such case, exit with a new code 6 "The release window cannot be found or appears to be invalid".
 
 ### Release >= 2.9 ###
 New environment variable : 
